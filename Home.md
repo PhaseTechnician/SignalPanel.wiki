@@ -7,13 +7,14 @@
 ### User
  You can ignore user interface, but don`t ignore the plug section.
 * [user interface](https://github.com/PhaseTechnician/SignalPanel/wiki/UserInterface)
-* pipe
+* [pipe]
 * [plug](https://github.com/PhaseTechnician/SignalPanel/wiki/plugs)
-* adapter
+* [adapter](https://github.com/PhaseTechnician/SignalPanel/wiki/adapter)
 * feature
 ### Developer
  If you want to extend the SP, Please read this.
-* new plug
-* pipe work flow
+* add plug
+* [panel file structure](examples/examplePanel.xml)
+* [pipe work flow](https://github.com/PhaseTechnician/SignalPanel/wiki/pipeWorkFlow)
 
 
