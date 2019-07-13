@@ -8,7 +8,7 @@
  You can ignore user interface, but don`t ignore the plug section.
 * user interface
 * pipe
-* [plug](user/plugs.md)
+* [plug](user/plugs)
 * adapter
 * feature
 ### Developer
