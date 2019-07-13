@@ -1,4 +1,5 @@
 # Signal Panel
+![image](images/icon.png)
 ## Sketch
  this application is used to control your LOT-device by your phone.In the future, it will support WIFI,USB and Blue Tooth. User can easily combine the control panel by drag and zoom the plug form drawer, they also can config the plug`s feature and reactor by edit the param. Even more, user can use the sensor of their phone to do something cooler.
 ## List
@@ -7,7 +8,7 @@
  You can ignore user interface, but don`t ignore the plug section.
 * user interface
 * pipe
-* plug
+* [plug](user/plugs.md)
 * adapter
 * feature
 ### Developer
