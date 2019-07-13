@@ -1,7 +1,7 @@
 # User Interface
 ## MainActivity
 When you start app,it will look this:  
-![start](images/start.jpg)  
+![start](images/startActivity.jpg)  
 You can click the float buttun to add a new panel.  
 Drag from left, you will open the slide list.    
 

@@ -6,9 +6,9 @@
  Do you want to know more things about SP(Signal Panel)? If so, please see the following blocks for more information.
 ### User
  You can ignore user interface, but don`t ignore the plug section.
-* user interface
+* [user interface](UserInterface.md)
 * pipe
-* [plug](user/plugs)
+* [plug](plugs.md)
 * adapter
 * feature
 ### Developer
