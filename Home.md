@@ -6,9 +6,9 @@
  Do you want to know more things about SP(Signal Panel)? If so, please see the following blocks for more information.
 ### User
  You can ignore user interface, but don`t ignore the plug section.
-* [user interface](UserInterface.md)
+* [user interface](https://github.com/PhaseTechnician/SignalPanel/wiki/UserInterface)
 * pipe
-* [plug](plugs.md)
+* [plug](https://github.com/PhaseTechnician/SignalPanel/wiki/plugs)
 * adapter
 * feature
 ### Developer
